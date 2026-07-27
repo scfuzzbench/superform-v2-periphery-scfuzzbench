@@ -55,8 +55,8 @@ contract HalmosTester is ActorManager, AssetManager, SymTest, Test {
     /// This contains all calls to be performed in the tester constructor, both for Echidna and Foundry
     function setUp() public virtual {
         // 1. Add additional actors
-        _addActor(address(0x100)); // Actor 1
-        _addActor(address(0x200)); // Actor 2
+        _addActor(address(0x10000)); // Actor 1
+        _addActor(address(0x20000)); // Actor 2
 
         // 2. Create assets using AssetManager
         _newAsset(DECIMALS); // Deploy token with 18 decimals
